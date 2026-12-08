@@ -1,4 +1,6 @@
-# AngularCourse
+# Angular Revision
+
+A small **Angular 20** practice project I use to revisit the framework's fundamentals. It currently contains one standalone component with a template-driven contact form (`FormsModule`, two-way binding with `ngModel`) that displays the submitted values. The workspace was generated with the Angular CLI with server-side rendering enabled.
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.9.
 
